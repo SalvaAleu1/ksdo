@@ -3,9 +3,9 @@ import SiteHeader from '@/components/SiteHeader';
 
 const people = [
   {name:'John Tier Bak',role:'Founder & Executive Director',bio:[
-    'John Tier Bak founded Knowledge Spear Development Organization to advance education and help communities use knowledge as a foundation for progress. He has worked in public service and humanitarian and community programmes in South Sudan.',
+    'John Tier Bak founded Knowledge Spear Development Organization to advance education and help communities use knowledge as a foundation for progress. Born in rural South Sudan in 1989, he fled to Kenya in 2004 to pursue education and completed his primary and secondary schooling at Kakuma Refugee Camp. His experience as a young refugee shaped his belief that ideas and education can change society.',
     'He began humanitarian work in 2010 as a Field Officer with the Carter Center’s Sudan Guinea Worm Eradication Program. During his undergraduate studies in India, he took part in community outreach supporting older people, women and young people. After returning to South Sudan, he worked as a Nutrition Assistant with Action for Development (AFOD) in 2018, then as a Programme Instructor with Ujamaa Africa on gender-based violence and sexual assault prevention.',
-    'He later served as Financial Controller at SunGate, a solar energy company, in 2019, and joined the South Sudan Pensions Fund in 2021 as Assistant Manager. He holds a BA in Economics from Loyola College, Chennai, and an MA in Economics from Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, India.'
+    'He later served as Financial Controller at SunGate, a solar energy company, in 2019, and joined the South Sudan Pensions Fund in 2021 as Assistant Manager. He holds a BA in Economics from Loyola College, Chennai, and an MA in Economics from Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, India. He believes that personal success is measured not only by individual achievement, but also by using knowledge to enlighten and uplift others.'
   ],education:'MA Economics, KIIT University, Bhubaneswar · BA Economics, Loyola College, Chennai'},
   {name:'Deng Akech Deng',role:'Co-founder & Programme Coordinator',bio:[
     'Deng Akech Deng is a lawyer, theologian, civil servant and public health worker who supports programme coordination at KSDO.',
