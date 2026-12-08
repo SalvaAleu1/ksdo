@@ -28,3 +28,17 @@
 .profile-contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .profile-contact a{font-size:10px;color:var(--green);font-weight:700}
 @media(max-width:680px){.organogram{padding:20px 12px}.org-units{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.org-level{gap:10px}.org-card{min-width:145px;padding:12px 10px}.org-card.org-board{min-width:220px}.org-card.org-exec,.org-card.org-audit{min-width:140px}.org-management .org-card{min-width:145px}.org-bottom span{font-size:9px}}
+
+/* Team directory */
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.team-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 6px 20px #173a2b08}
+.team-photo{height:250px;background:#e8f2eb;overflow:hidden}
+.team-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 25%}
+.team-body{padding:21px}
+.team-role{color:var(--green);font-size:11px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}
+.team-body h2{font:700 21px/1.2 'Playfair Display',serif;margin:9px 0}
+.team-body p{color:var(--muted);font-size:12px;line-height:1.75;margin:0}
+.team-contact{display:grid;gap:5px;margin-top:13px;padding-top:12px;border-top:1px solid var(--line)}
+.team-contact a{color:var(--green);font-size:11px;font-weight:700;overflow-wrap:anywhere}
+@media(max-width:900px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.team-grid{grid-template-columns:1fr}.team-photo{height:280px}.team-body{padding:18px}}

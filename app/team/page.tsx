@@ -52,7 +52,7 @@ export default function TeamPage() {
             <div className="org-heading">
               <div className="eyebrow" style={{ color: 'var(--green)' }}>Governance & management</div>
               <h2 id="organogram-title">KSDO organizational structure</h2>
-              <p>The organogram presents the governing, oversight, leadership and functional roles described in KSDO’s organizational profile.</p>
+              <p>KSDO’s governance and management structure.</p>
             </div>
             <OrgChart />
           </section>

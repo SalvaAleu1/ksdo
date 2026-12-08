@@ -1,58 +1,54 @@
 import { orgChart } from '@/lib/site';
 
-// Organogram rendered from lib/site.ts, following the chart in the KSDO organizational profile.
 export default function OrgChart() {
   const { board, auditor, executive, coordinators, departments, volunteers } = orgChart;
   return (
-    <div className="orgchart" role="img" aria-label="KSDO organogram">
-      <div className="org-tier">
-        <div className="org-node org-node-board">
+    <div className="organogram" aria-label="KSDO organizational structure">
+      <div className="org-level">
+        <div className="org-card org-board">
           <strong>{board.role}</strong>
           <span>{board.note}</span>
         </div>
       </div>
-      <div className="org-connector" />
-      <div className="org-tier org-tier-2">
-        <div className="org-node org-node-exec">
+      <div className="org-stem" />
+      <div className="org-level">
+        <div className="org-card org-exec">
           <strong>{executive.role}</strong>
-          <em>{executive.holder}</em>
+          <span>{executive.holder}</span>
           <span>{executive.note}</span>
         </div>
-        <div className="org-node org-node-audit">
+        <div className="org-card org-audit">
           <strong>{auditor.role}</strong>
           <span>{auditor.note}</span>
         </div>
       </div>
-      <div className="org-connector" />
-      <div className="org-tier org-tier-3">
-        {coordinators.map((c) => (
-          <div className="org-node" key={c.role}>
-            <strong>{c.role}</strong>
-            {c.holder && <em>{c.holder}</em>}
+      <div className="org-stem" />
+      <div className="org-level org-management">
+        {coordinators.map((item) => (
+          <div className="org-card" key={item.role}>
+            <strong>{item.role}</strong>
+            {item.holder && <span>{item.holder}</span>}
           </div>
         ))}
       </div>
-      <div className="org-connector" />
-      <div className="org-tier org-tier-4">
-        {departments.map((d) => (
-          <div className="org-dept" key={d.role}>
-            <div className="org-node">
-              <strong>{d.role}</strong>
-              {d.holder && <em>{d.holder}</em>}
+      <div className="org-stem" />
+      <div className="org-units">
+        {departments.map((item) => (
+          <div className="org-unit" key={item.role}>
+            <div className="org-card">
+              <strong>{item.role}</strong>
+              {item.holder && <span>{item.holder}</span>}
             </div>
-            {d.sub.length > 0 && (
-              <div className="org-subs">
-                {d.sub.map((s) => (
-                  <span key={s}>{s}</span>
-                ))}
-              </div>
+            {item.sub.length > 0 && (
+              <>
+                <div className="org-unit-stem" />
+                <div className="org-support">{item.sub.join(' · ')}</div>
+              </>
             )}
           </div>
         ))}
       </div>
-      <div className="org-volunteers">
-        <span>{volunteers}</span>
-      </div>
+      <div className="org-bottom"><span>{volunteers}</span></div>
     </div>
   );
 }

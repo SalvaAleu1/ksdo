@@ -51,7 +51,7 @@ export const team: Person[] = [
   { name: 'Marko Yak Manut', role: 'HR and Admin Officer', photo: '/team/marko-yak-manut.jpg', bio: 'Leads human resources and administration, supporting staff, volunteers and the Secretariat’s records.', phone: '+211 924 223522', email: 'markoyakmanut@gmail.com' },
   { name: 'Dr. Madut Ngot Aniin', role: 'Health Coordinator', photo: '/team/madut-ngot-aniin.jpg', bio: 'Coordinates KSDO’s health work, including health supplies for rural health facilities and mental and reproductive health support.' },
   { name: 'Simon Majok', role: 'Agriculture Coordinator', photo: '/team/simon-majok.jpg', bio: 'Coordinates agriculture and food security work, promoting modern farming methods and livelihood support for women and youth.' },
-  { name: 'Salva Aleu', role: 'Education Coordinator', photo: '/team/salva-aleu.jpg', bio: 'Coordinates KSDO’s education work, including scholarship support, learning materials and support for schools.' },
+  { name: 'Salva Aleu Wol Aleu', role: 'Education Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates KSDO’s education work, including scholarship support, learning materials and support for schools.' },
   { name: 'Eng. Monica Adut', role: 'Field Assistant', photo: '/team/monica-adut.jpg', bio: 'Supports KSDO’s field activities and engagement with communities, students and partner schools.' },
   { name: 'Kuel Ajang Kuel', role: 'Finance Assistant', photo: '/team/kuel-ajang-kuel.jpg', bio: 'Supports the finance team with day-to-day financial administration and record-keeping.' },
 ];

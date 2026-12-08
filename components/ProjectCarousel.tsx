@@ -43,7 +43,6 @@ export default function ProjectCarousel() {
             </div>
             <button onClick={() => setActive((v) => (v + 1) % slides.length)} aria-label="Next slide">→</button>
           </div>
-          <span className="feature-timer">Automatic rotation · 15 seconds</span>
         </div>
       </div>
     </section>
