@@ -140,3 +140,50 @@
 
 /* Use KSDO's own project photography on the homepage. */
 .hero-bg{background-image:linear-gradient(90deg,rgba(0,72,73,.88),rgba(0,131,155,.72) 53%,rgba(0,101,99,.52)),url('/projects/scholars-hope-secondary.jpg')!important}
+
+
+/* Responsive team portraits and hierarchical organogram */
+.team-photo{position:relative;aspect-ratio:4/4.2;height:auto;min-height:0}
+.team-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.team-photo-salva img{object-position:center 24%}
+.team-body{min-width:0}
+.team-body h2,.team-contact a{overflow-wrap:anywhere}
+.orgchart{width:100%;max-width:100%;overflow-x:hidden;box-sizing:border-box}
+.org-tier{flex-wrap:wrap;align-items:stretch}
+.org-tier-2{justify-content:center;gap:18px}
+.org-node-audit{position:static;transform:none;align-self:center}
+.org-tier-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.org-tier-3 .org-node{min-width:0;max-width:none;width:100%;margin-top:14px;box-sizing:border-box}
+.org-tier-3::before{left:16.7%;right:16.7%}
+.org-tier-4{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;min-width:0;width:100%}
+.org-dept{width:auto;min-width:0;margin-top:14px}
+.org-dept .org-node{min-width:0;width:100%;box-sizing:border-box}
+.org-tier-4::before{left:16.7%;right:16.7%}
+.org-subs{min-width:0}
+@media(max-width:900px){
+  .team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .orgchart{padding:26px 16px}
+  .org-tier-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .org-tier-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .org-tier-3::before,.org-tier-4::before{display:none}
+}
+@media(max-width:600px){
+  .team-grid{grid-template-columns:1fr}
+  .team-card{max-width:520px;width:100%;margin-inline:auto}
+  .team-photo{aspect-ratio:4/3.5}
+  .team-body{padding:18px}
+  .org-section{margin-top:56px;padding-top:42px}
+  .orgchart{padding:20px 12px;border-radius:12px}
+  .org-tier{gap:10px}
+  .org-node{min-width:0;max-width:none;width:100%;padding:12px 10px;box-sizing:border-box}
+  .org-node-board{min-width:0;width:min(100%,340px)}
+  .org-tier-2{display:grid;grid-template-columns:1fr}
+  .org-node-exec,.org-node-audit{min-width:0;width:100%;max-width:360px;justify-self:center}
+  .org-tier-3{grid-template-columns:1fr;gap:8px}
+  .org-tier-3 .org-node{margin-top:0}
+  .org-tier-4{grid-template-columns:1fr;gap:8px}
+  .org-dept{margin-top:0}
+  .org-dept .org-node{min-height:64px}
+  .org-connector{height:22px}
+  .org-volunteers{margin-top:18px;padding:10px 18px;text-align:center}
+}
