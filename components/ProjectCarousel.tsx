@@ -1,9 +1,51 @@
 'use client';
-import {useEffect,useState} from 'react';
-const slides=[
- ['https://www.unicef.org/southsudan/sites/unicef.org.southsudan/files/styles/media_large_image/public/south-sudan-2018-malakal-education-2.jpg.webp?itok=Tjuss3fZ','Inclusive Education','Every child deserves the chance to learn','Quality, inclusive education creates opportunity and strengthens communities.','UNICEF South Sudan'],
- ['https://images.squarespace-cdn.com/content/v1/622788d3e3ba772c3c93eb9c/1658220439523-X8980KR05GBWLEKADU9V/Yambio%2B01.jpg','Girls’ Education','Keeping girls in school changes futures','Removing barriers to education helps girls build confidence and shape their own futures.','Windle Trust International'],
- ['https://www.ri.org/content/uploads/2019/08/south-sudan-bunj-140819-vi.jpg','Vocational Skills','Skills create pathways to independence','Practical learning and vocational opportunities help people strengthen their livelihoods.','Relief International'],
- ['https://southsudan.un.org/sites/default/files/styles/hero_header_2xl_1x/public/2023-05/food.jpg?itok=qkD77mXj','Women’s Empowerment','Women are central to community progress','Supporting women’s skills, livelihoods and participation strengthens families and communities.','United Nations in South Sudan']
+import { useEffect, useState } from 'react';
+
+// Slides use KSDO’s own photographs from the organizational profile.
+const slides = [
+  { src: '/projects/scholars-hope-secondary.jpg', tag: 'Scholarships', title: 'Talent should never be limited by poverty', text: 'KSDO scholars at Hope Secondary School, Lietnhom, supported through our merit- and need-based sponsorship programme.', credit: 'KSDO scholars, Hope Secondary School' },
+  { src: '/projects/scholars-thiik-mangar-4.jpg', tag: 'Learning', title: 'Learning that reaches rural schools', text: 'Our education work strengthens schools in rural and low-income communities across South Sudan.', credit: 'KSDO education programme' },
+  { src: '/projects/scholars-marol-academy.jpg', tag: 'Students', title: 'Opportunity for the next generation', text: 'Young people in KSDO’s sponsorship programme are supported to build careers and serve their communities.', credit: 'KSDO scholars, Marol Academy' },
+  { src: '/projects/scholars-mayom-biong-2.jpg', tag: 'Community', title: 'Education that brings communities together', text: 'Schools, families and partners working together to keep children learning.', credit: 'KSDO scholars, Mayom Biong Secondary School' },
 ];
-export default function ProjectCarousel(){const [active,setActive]=useState(0);useEffect(()=>{const id=window.setInterval(()=>setActive(v=>(v+1)%slides.length),15000);return()=>window.clearInterval(id)},[]);return <section className="section featured"><div className="wrap"><div className="section-head"><div className="eyebrow" style={{color:'var(--green)'}}>South Sudan in focus</div><h2>Education. Skills. Opportunity.</h2><p>Stories and imagery from South Sudan that reflect the issues and opportunities at the heart of KSDO’s work.</p></div><div className="feature-stage" aria-roledescription="carousel"><div className="feature-image" style={{backgroundImage:`url('${slides[active][0]}')`}}/><div className="feature-shade"/><div className="feature-copy" key={active}><span className="feature-tag">{slides[active][1]}</span><h3>{slides[active][2]}</h3><p>{slides[active][3]}</p><a className="btn btn-yellow" href="/programmes">Explore our programmes →</a><small className="feature-credit">Image: {slides[active][4]}</small></div><div className="feature-controls"><button onClick={()=>setActive(v=>(v+slides.length-1)%slides.length)} aria-label="Previous slide">←</button><div className="feature-dots">{slides.map((s,i)=><button key={s[1]} aria-label={`Show slide ${i+1}`} aria-current={active===i} onClick={()=>setActive(i)}/>)}</div><button onClick={()=>setActive(v=>(v+1)%slides.length)} aria-label="Next slide">→</button></div><span className="feature-timer">Automatic rotation · 15 seconds</span></div></div></section>}
+
+export default function ProjectCarousel() {
+  const [active, setActive] = useState(0);
+  useEffect(() => {
+    const id = window.setInterval(() => setActive((v) => (v + 1) % slides.length), 15000);
+    return () => window.clearInterval(id);
+  }, []);
+  const s = slides[active];
+  return (
+    <section className="section featured">
+      <div className="wrap">
+        <div className="section-head">
+          <div className="eyebrow" style={{ color: 'var(--green)' }}>Our work in South Sudan</div>
+          <h2>Education. Skills. Opportunity.</h2>
+          <p>A look at the students, schools and communities at the heart of KSDO’s work.</p>
+        </div>
+        <div className="feature-stage" aria-roledescription="carousel">
+          <div className="feature-image" style={{ backgroundImage: `url('${s.src}')` }} />
+          <div className="feature-shade" />
+          <div className="feature-copy" key={active}>
+            <span className="feature-tag">{s.tag}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+            <a className="btn btn-yellow" href="/projects">See our projects →</a>
+            <small className="feature-credit">Photo: {s.credit}</small>
+          </div>
+          <div className="feature-controls">
+            <button onClick={() => setActive((v) => (v + slides.length - 1) % slides.length)} aria-label="Previous slide">←</button>
+            <div className="feature-dots">
+              {slides.map((sl, i) => (
+                <button key={sl.src} aria-label={`Show slide ${i + 1}`} aria-current={active === i} onClick={() => setActive(i)} />
+              ))}
+            </div>
+            <button onClick={() => setActive((v) => (v + 1) % slides.length)} aria-label="Next slide">→</button>
+          </div>
+          <span className="feature-timer">Automatic rotation · 15 seconds</span>
+        </div>
+      </div>
+    </section>
+  );
+}
