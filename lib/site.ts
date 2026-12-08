@@ -10,7 +10,7 @@ export const org = {
   registration: 'Registered with the Relief and Rehabilitation Commission (RRC) as a National Non-Governmental Organization under Chapter 3, Section 10 of the NGOs Act 2016, Republic of South Sudan. Reg. No. 5219.',
   address: 'Agoth-Chithiik Building, Hai Referendum, Juba, South Sudan',
   phones: ['+211 921 300937', '+211 925 252174'],
-  email: 'tierbakbol.ksdoed@gmail.com',
+  email: 'info@ksdoss.org',
   website: 'www.ksdosouthsudan.org',
   siteUrl: 'https://ksdosouthsudan.org',
   logo: '/logo.jpg',
@@ -68,7 +68,7 @@ export const orgChart = {
   ],
   departments: [
     { role: 'HR & Admin Officer', holder: 'Marko Yak Manut', sub: ['Support Staff'] },
-    { role: 'Education Coordinator', holder: 'Salva Aleu', sub: ['Teachers', 'Assistants'] },
+    { role: 'Education Coordinator', holder: 'Salva Aleu Wol Aleu', sub: ['Teachers', 'Assistants'] },
     { role: 'Research & Endowment Officer', sub: [] },
     { role: 'Health Coordinator', holder: 'Dr. Madut Ngot Aniin', sub: [] },
     { role: 'Agriculture Coordinator', holder: 'Simon Majok', sub: [] },
@@ -132,8 +132,8 @@ export const projects: Project[] = [
     title: 'FFA',
     funding: 'Member and donor contributions',
     status: 'Passive',
-    description: 'Project listed in the organizational profile. Full description to be added.',
-    images: [{ src: '/logo.jpg', caption: 'KSDO' }],
+    description: 'Food security and community support activities.',
+    images: [{ src: '/projects/food-security.jpg', caption: 'Community food security' }],
   },
 ];
 

@@ -15,12 +15,17 @@
 .hero-bg{background-color:#075b69}
 .photo-panel{background-size:cover;background-position:center}
 
-/* Programme cards: brand-coloured headers instead of external images */
-.program-img{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,#076b50,#0b8a67)}
-.program-img span{font-size:42px;color:#fff;opacity:.92;line-height:1}
-.program-img.tone-teal{background:linear-gradient(135deg,#0b5f6b,#1d8c9b)}
-.program-img.tone-olive{background:linear-gradient(135deg,#5b6b1f,#8aa033)}
-.program-img.tone-green{background:linear-gradient(135deg,#076b50,#0b8a67)}
+/* Programme cards use relevant KSDO project photography. */
+.program-img{height:190px;background-size:cover;background-position:center;position:relative}
+.program-img.education{background-image:url('/projects/scholars-thiik-mangar-3.jpg')}
+.program-img.community{background-image:url('/projects/food-security.jpg')}
+.program-img.women{background-image:url('/projects/food-security.jpg')}
+.program-img.youth{background-image:url('/projects/scholars-marol-academy.jpg')}
+.program-img::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#073d31aa,transparent 65%)}
+.programme-detail{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:44px;align-items:start}
+.programme-photo{height:390px;border-radius:16px;overflow:hidden;background:#e8f2eb}
+.programme-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:760px){.programme-detail{grid-template-columns:1fr;gap:26px}.programme-photo{height:280px}}
 
 /* Footer brand on dark background */
 .footer-brand{color:#fff}
