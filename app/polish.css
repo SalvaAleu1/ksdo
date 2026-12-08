@@ -132,3 +132,6 @@
   .donate-card{padding:22px}
   .footergrid{grid-template-columns:1fr 1fr}
 }
+
+/* Use KSDO's own project photography on the homepage. */
+.hero-bg{background-image:linear-gradient(90deg,rgba(0,72,73,.88),rgba(0,131,155,.72) 53%,rgba(0,101,99,.52)),url('/projects/scholars-hope-secondary.jpg')!important}
