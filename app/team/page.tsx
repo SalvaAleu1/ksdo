@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import OrgChart from '@/components/OrgChart';
@@ -31,8 +32,15 @@ export default function TeamPage() {
           <div className="team-grid">
             {team.map((person, index) => (
               <article className="team-card" key={person.name}>
-                <div className="team-photo">
-                  <img src={person.photo} alt={person.name} loading={index > 2 ? 'lazy' : 'eager'} />
+                <div className={`team-photo ${person.name === 'Salva Aleu Wol Aleu' ? 'team-photo-salva' : ''}`}>
+                  <Image
+                    src={person.photo}
+                    alt={person.name}
+                    fill
+                    sizes="(max-width: 600px) 100vw, (max-width: 900px) 50vw, 33vw"
+                    priority={index < 3}
+                    quality={78}
+                  />
                 </div>
                 <div className="team-body">
                   <div className="team-role">{person.role}</div>
