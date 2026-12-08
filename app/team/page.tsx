@@ -40,7 +40,7 @@ export default function TeamPage() {
                   <p>{person.bio}</p>
                   {(person.phone || person.email) && (
                     <div className="team-contact">
-                      {person.phone && <a href={`tel:${person.phone.replace(/\\s/g, '')}`}>{person.phone}</a>}
+                      {person.phone && <a href={`tel:${person.phone.replace(/\s/g, '')}`}>{person.phone}</a>}
                       {person.email && <a href={`mailto:${person.email}`}>{person.email}</a>}
                     </div>
                   )}
