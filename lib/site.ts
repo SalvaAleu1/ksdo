@@ -47,11 +47,11 @@ export type Person = { name: string; role: string; photo: string; bio: string; p
 export const team: Person[] = [
   { name: 'John Tier Bak', role: 'Executive Director', photo: '/team/john-tier-bak.jpg', bio: 'Leads KSDO’s strategic direction, institutional leadership and overall programme delivery, and heads the Secretariat.', phone: '+211 921 300937', email: 'tierbak98@gmail.com' },
   { name: 'Deng Akech Deng', role: 'Project Manager', photo: '/team/deng-akech-deng.jpg', bio: 'Coordinates programme planning and implementation across KSDO’s education and community development work.', phone: '+211 925 252174', email: 'dengthonpiny@gmail.com' },
+  { name: 'Salva Aleu Wol Aleu', role: 'Program Coordinator & Education Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates programme planning and implementation across KSDO’s education and community development work. Also coordinates KSDO’s education work, including scholarship support, learning materials and support for schools.' },
   { name: 'Apiny Ruop Deng', role: 'Finance Manager', photo: '/team/apiny-ruop-deng.jpg', bio: 'Oversees financial management, planning and accountability, so that resources are used responsibly.' },
   { name: 'Marko Yak Manut', role: 'HR and Admin Officer', photo: '/team/marko-yak-manut.jpg', bio: 'Leads human resources and administration, supporting staff, volunteers and the Secretariat’s records.', phone: '+211 924 223522', email: 'markoyakmanut@gmail.com' },
   { name: 'Dr. Madut Ngot Aniin', role: 'Health Coordinator', photo: '/team/madut-ngot-aniin.jpg', bio: 'Coordinates KSDO’s health work, including health supplies for rural health facilities and mental and reproductive health support.' },
   { name: 'Simon Majok', role: 'Agriculture Coordinator', photo: '/team/simon-majok.jpg', bio: 'Coordinates agriculture and food security work, promoting modern farming methods and livelihood support for women and youth.' },
-  { name: 'Salva Aleu Wol Aleu', role: 'Program Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates KSDO’s education work, including scholarship support, learning materials and support for schools.' },
   { name: 'Eng. Monica Adut', role: 'Field Assistant', photo: '/team/monica-adut.jpg', bio: 'Supports KSDO’s field activities and engagement with communities, students and partner schools.' },
   { name: 'Kuel Ajang Kuel', role: 'Finance Assistant', photo: '/team/kuel-ajang-kuel.jpg', bio: 'Supports the finance team with day-to-day financial administration and record-keeping.' },
 ];
@@ -62,13 +62,13 @@ export const orgChart = {
   auditor: { role: 'Independent Auditor', note: 'Independent oversight' },
   executive: { role: 'Executive Director', holder: 'John Tier Bak', note: 'Leads the Secretariat and programme delivery' },
   coordinators: [
-    { role: 'Program Coordinator', holder: 'Salva Aleu Wol Aleu' },
     { role: 'Project Manager', holder: 'Deng Akech Deng' },
+    { role: 'Program Coordinator', holder: 'Salva Aleu Wol Aleu' },
     { role: 'Finance Manager', holder: 'Apiny Ruop Deng' },
   ],
   departments: [
     { role: 'HR & Admin Officer', holder: 'Marko Yak Manut', sub: ['Support Staff'] },
-    { role: 'Education Coordinator', sub: ['Teachers', 'Assistants'] },
+    { role: 'Education Coordinator', holder: 'Salva Aleu Wol Aleu', sub: ['Teachers', 'Assistants'] },
     { role: 'Research & Endowment Officer', sub: [] },
     { role: 'Health Coordinator', holder: 'Dr. Madut Ngot Aniin', sub: [] },
     { role: 'Agriculture Coordinator', holder: 'Simon Majok', sub: [] },
