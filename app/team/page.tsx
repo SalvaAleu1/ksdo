@@ -1,4 +1,6 @@
 import Image from 'next/image';
+import Link from 'next/link';
+import { slugify } from '@/lib/site';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import OrgChart from '@/components/OrgChart';
@@ -44,7 +46,7 @@ export default function TeamPage() {
                 </div>
                 <div className="team-body">
                   <div className="team-role">{person.role}</div>
-                  <h2>{person.name}</h2>
+                  <h2><Link href={`/team/${slugify(person.name)}`}>{person.name}</Link></h2>
                   <p>{person.bio}</p>
                   {(person.phone || person.email) && (
                     <div className="team-contact">
