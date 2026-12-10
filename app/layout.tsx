@@ -12,7 +12,6 @@ export const metadata: Metadata = {
   description: 'Knowledge Spear Development Organization (KSDO) is a South Sudanese non-profit advancing inclusive education, scholarships, teacher development, youth empowerment and community development.',
   applicationName: 'Knowledge Spear Development Organization',
   keywords: ['Knowledge Spear Development Organization', 'KSDO South Sudan', 'education in South Sudan', 'scholarships in South Sudan', 'inclusive education', 'teacher development', 'youth empowerment', 'child protection', 'community development', 'Juba South Sudan NGO'],
-  alternates: { canonical: '/' },
   icons: { icon: [{ url: '/icon.jpg', type: 'image/jpeg' }], shortcut: [{ url: '/icon.jpg', type: 'image/jpeg' }], apple: [{ url: '/apple-icon.jpg', type: 'image/jpeg' }] },
   openGraph: { title: 'Knowledge Spear Development Organization (KSDO)', description: 'Knowledge is Freedom. Expanding access to inclusive education and strengthening communities across South Sudan.', url: siteUrl, siteName: 'Knowledge Spear Development Organization', type: 'website', locale: 'en_US', images: [{ url: brandLogo, width: 774, height: 774, alt: 'Official Knowledge Spear Development Organization logo' }] },
   twitter: { card: 'summary_large_image', title: 'Knowledge Spear Development Organization (KSDO)', description: 'Knowledge is Freedom. Advancing inclusive education and community development in South Sudan.', images: [brandLogo] },
