@@ -1,11 +1,14 @@
 import Link from 'next/link';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import type { Metadata } from 'next';
 import { donation, org } from '@/lib/site';
 
 export const metadata = {
   title: 'Donate',
   description: 'Support Knowledge Spear Development Organization’s education and community programmes in South Sudan.',
+  alternates: { canonical: '/donate' },
+  openGraph: { title: 'Support KSDO', description: 'Support education and community development in South Sudan.', url: 'https://ksdoss.org/donate', type: 'website' },
 };
 
 const bank = donation.bank;
