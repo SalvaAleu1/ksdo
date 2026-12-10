@@ -187,3 +187,7 @@
   .org-connector{height:22px}
   .org-volunteers{margin-top:18px;padding:10px 18px;text-align:center}
 }
+
+.program-img.teacher{background-image:url('/projects/scholars-thiik-mangar-4.jpg')}
+.program-img.child{background-image:url('/projects/child-rights.jpg')}
+.program-img.community{background-image:url('/projects/health-services.jpg')}
