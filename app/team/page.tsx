@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { slugify } from '@/lib/site';
+import type { Metadata } from 'next';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import OrgChart from '@/components/OrgChart';
@@ -8,7 +9,9 @@ import { team } from '@/lib/site';
 
 export const metadata = {
   title: 'Our Team',
-  description: 'Meet the leadership and programme team of Knowledge Spear Development Organization.',
+  description: 'Meet the leadership, project management and programme team of Knowledge Spear Development Organization (KSDO) in South Sudan.',
+  alternates: { canonical: '/team' },
+  openGraph: { title: 'KSDO Leadership & Team', description: 'Meet the people advancing education and community development across South Sudan.', url: 'https://ksdoss.org/team', type: 'website' },
 };
 
 export default function TeamPage() {
