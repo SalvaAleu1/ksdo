@@ -191,3 +191,66 @@
 .program-img.teacher{background-image:url('/projects/scholars-thiik-mangar-4.jpg')}
 .program-img.child{background-image:url('/projects/child-rights.jpg')}
 .program-img.community{background-image:url('/projects/health-services.jpg')}
+
+
+/* KSDO organogram: redraw to match the supplied organizational chart.
+   Preserve the existing orgChart data; this section controls presentation only. */
+.orgchart-reference{display:block;width:100%;max-width:100%;padding:30px 22px 34px;overflow:visible;box-sizing:border-box;background:#f5f9f6}
+.orgchart-reference .org-node{min-width:0;max-width:none;min-height:58px;padding:12px 10px;border:1px solid #3156a0;border-radius:11px;background:#5b91d0;box-shadow:none;color:#fff;display:flex;align-items:center;justify-content:center;text-align:center}
+.orgchart-reference .org-node strong{color:#fff;font-size:clamp(11px,1.1vw,14px);font-weight:500;line-height:1.35}
+.orgchart-reference .org-node-board{width:min(220px,100%);min-height:72px;margin:auto;background:#273f9b;border-color:#273f9b}
+.orgchart-reference .org-node-board strong{font-size:14px}
+.orgchart-board-row{display:flex;justify-content:center}
+.orgchart-governance{position:relative;padding-top:80px}
+.orgchart-governance-line{position:absolute;top:0;left:50%;height:40px;width:2px;background:#8199a5}
+.orgchart-governance-nodes{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,220px));justify-content:center;gap:24px}
+.orgchart-governance-nodes:before{content:"";position:absolute;left:25%;right:25%;top:-40px;height:2px;background:#8199a5}
+.orgchart-governance-nodes .org-node{position:relative;min-height:70px}
+.orgchart-governance-nodes .org-node:before{content:"";position:absolute;top:-40px;left:50%;height:40px;width:2px;background:#8199a5}
+.orgchart-management{position:relative;margin-top:56px;padding-top:34px}
+.orgchart-management-line{position:absolute;top:0;left:16.666%;right:16.666%;height:2px;background:#8199a5}
+.orgchart-management-line:before{content:"";position:absolute;left:50%;top:-34px;height:34px;width:2px;background:#8199a5}
+.orgchart-management-nodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:900px;margin:0 auto}
+.orgchart-management-nodes .org-node{position:relative;min-height:58px}
+.orgchart-management-nodes .org-node:before{content:"";position:absolute;top:-34px;left:50%;height:34px;width:2px;background:#8199a5}
+.orgchart-management-nodes .org-node-project{background:#4d86c8}
+.orgchart-department-branch{height:44px;width:2px;background:#8199a5;margin:0 auto}
+.orgchart-departments{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-items:start}
+.orgchart-departments:before{content:"";position:absolute;top:0;left:8.333%;right:8.333%;height:2px;background:#8199a5}
+.orgchart-department{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:14px;padding-top:18px;min-width:0}
+.orgchart-department:before{content:"";position:absolute;top:0;left:50%;height:18px;width:2px;background:#8199a5}
+.orgchart-department .org-node-department{min-height:82px}
+.orgchart-department .org-node-department strong{overflow-wrap:anywhere}
+.orgchart-subordinates{display:flex;flex-direction:column;gap:10px}
+.orgchart-reference .org-node-subordinate{min-height:48px;background:#77afd5;border-color:#5c9bc8}
+.orgchart-volunteers{display:flex;flex-direction:column;align-items:center;margin-top:18px}
+.orgchart-volunteer-line{height:26px;width:2px;background:#8199a5}
+.orgchart-volunteers .org-node{width:min(180px,100%)}
+@media(max-width:900px){
+ .orgchart-reference{padding:24px 14px}
+ .orgchart-departments{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}
+ .orgchart-departments:before{display:none}
+ .orgchart-department{padding-top:0}
+ .orgchart-department:before{display:none}
+ .orgchart-department .org-node-department{min-height:74px}
+}
+@media(max-width:560px){
+ .orgchart-reference{padding:20px 10px}
+ .orgchart-governance{padding-top:62px}
+ .orgchart-governance-line{height:31px}
+ .orgchart-governance-nodes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .orgchart-governance-nodes:before{top:-31px}
+ .orgchart-governance-nodes .org-node:before{top:-31px;height:31px}
+ .orgchart-management{margin-top:42px;padding-top:26px}
+ .orgchart-management-line{left:16.666%;right:16.666%}
+ .orgchart-management-line:before{top:-26px;height:26px}
+ .orgchart-management-nodes{gap:8px}
+ .orgchart-management-nodes .org-node{min-height:64px;padding:9px 5px}
+ .orgchart-management-nodes .org-node:before{top:-26px;height:26px}
+ .orgchart-department-branch{height:28px}
+ .orgchart-departments{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .orgchart-department .org-node-department{min-height:72px;padding:9px 6px}
+ .orgchart-reference .org-node strong{font-size:11px}
+ .orgchart-reference .org-node-board strong{font-size:13px}
+ .orgchart-reference .org-node-subordinate{min-height:42px}
+}
