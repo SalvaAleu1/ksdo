@@ -254,3 +254,65 @@
  .orgchart-reference .org-node-board strong{font-size:13px}
  .orgchart-reference .org-node-subordinate{min-height:42px}
 }
+
+
+/* KSDO organogram — isolated styles for accurate desktop and phone layouts */
+.ksdo-org-chart{--org-line:#8299a4;--org-blue:#5b91d0;--org-dark:#293f9b;--org-light:#77afd5;width:100%;max-width:100%;box-sizing:border-box;padding:28px 18px 32px;background:#f5f9f6;border:1px solid var(--line);border-radius:16px;overflow:hidden;color:#fff}
+.ksdo-org-node{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:62px;padding:10px 8px;box-sizing:border-box;border:1px solid #3156a0;border-radius:10px;background:var(--org-blue);text-align:center;overflow-wrap:anywhere;word-break:normal}
+.ksdo-org-node strong{display:block;color:#fff;font-size:clamp(11px,1vw,14px);font-weight:600;line-height:1.3}
+.ksdo-org-node span{display:block;color:#f1f6ff;font-size:11px;line-height:1.25}
+.ksdo-org-board{display:flex;justify-content:center;position:relative;padding-bottom:54px}
+.ksdo-org-board:after{content:"";position:absolute;bottom:0;left:50%;height:54px;border-left:2px solid var(--org-line)}
+.ksdo-org-board-node{width:min(230px,100%);min-height:72px;background:var(--org-dark);border-color:var(--org-dark)}
+.ksdo-org-governance{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,220px));justify-content:center;gap:28px;padding-top:0;padding-bottom:58px}
+.ksdo-org-governance:before{content:"";position:absolute;top:0;left:25%;right:25%;border-top:2px solid var(--org-line)}
+.ksdo-org-governance:after{content:"";position:absolute;top:0;left:50%;height:1px;border-left:2px solid var(--org-line)}
+.ksdo-org-governance .ksdo-org-node:before{content:"";position:absolute;left:50%;bottom:100%;height:1px;border-left:2px solid var(--org-line)}
+.ksdo-org-management{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:920px;margin:0 auto;padding-top:34px;padding-bottom:46px}
+.ksdo-org-management:before{content:"";position:absolute;top:0;left:16.666%;right:16.666%;border-top:2px solid var(--org-line)}
+.ksdo-org-management:after{content:"";position:absolute;top:-58px;left:50%;height:58px;border-left:2px solid var(--org-line)}
+.ksdo-org-management .ksdo-org-node:before{content:"";position:absolute;left:50%;bottom:100%;height:34px;border-left:2px solid var(--org-line)}
+.ksdo-org-departments{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding-top:32px}
+.ksdo-org-departments:before{content:"";position:absolute;top:0;left:8.333%;right:8.333%;border-top:2px solid var(--org-line)}
+.ksdo-org-departments:after{content:"";position:absolute;top:-46px;left:50%;height:46px;border-left:2px solid var(--org-line)}
+.ksdo-org-department{position:relative;display:flex;flex-direction:column;gap:14px;min-width:0}
+.ksdo-org-department:before{content:"";position:absolute;top:-32px;left:50%;height:32px;border-left:2px solid var(--org-line)}
+.ksdo-org-department-node{min-height:82px}
+.ksdo-org-subtree{position:relative;display:flex;flex-direction:column;align-items:stretch;gap:12px;padding-top:2px}
+.ksdo-org-subtree:before{content:"";position:absolute;top:-14px;left:50%;height:14px;border-left:2px solid var(--org-line)}
+.ksdo-org-sub-node,.ksdo-org-volunteers-node{min-height:48px;background:var(--org-light);border-color:#5c9bc8}
+.ksdo-org-volunteers-node{margin-top:0}
+@media(max-width:900px){
+ .ksdo-org-chart{padding:24px 14px}
+ .ksdo-org-departments{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}
+ .ksdo-org-departments:before{left:16.666%;right:16.666%}
+}
+@media(max-width:600px){
+ .ksdo-org-chart{padding:18px 10px;border-radius:12px}
+ .ksdo-org-node{min-height:56px;padding:9px 6px;border-radius:9px}
+ .ksdo-org-node strong{font-size:11px}
+ .ksdo-org-node span{font-size:10px}
+ .ksdo-org-board{padding-bottom:28px}
+ .ksdo-org-board:after{height:28px}
+ .ksdo-org-governance{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-bottom:34px}
+ .ksdo-org-governance:before{left:25%;right:25%}
+ .ksdo-org-management{grid-template-columns:1fr;gap:10px;padding-top:18px;padding-bottom:28px;margin:0 auto;width:min(100%,300px)}
+ .ksdo-org-management:before{left:50%;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--org-line)}
+ .ksdo-org-management:after{top:-34px;height:34px}
+ .ksdo-org-management .ksdo-org-node{width:100%;min-height:50px}
+ .ksdo-org-management .ksdo-org-node:before{display:none}
+ .ksdo-org-departments{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px;padding-top:18px}
+ .ksdo-org-departments:before{display:none}
+ .ksdo-org-departments:after{top:-28px;height:28px}
+ .ksdo-org-department:before{display:none}
+ .ksdo-org-department-node{min-height:72px}
+ .ksdo-org-subtree{gap:8px}
+ .ksdo-org-subtree:before{top:-10px;height:10px}
+ .ksdo-org-sub-node,.ksdo-org-volunteers-node{min-height:44px}
+}
+@media(max-width:360px){
+ .ksdo-org-chart{padding:14px 7px}
+ .ksdo-org-departments{gap:14px 7px}
+ .ksdo-org-node{padding:8px 4px}
+ .ksdo-org-node strong{font-size:10px}
+}
