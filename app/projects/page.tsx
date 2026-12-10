@@ -6,7 +6,9 @@ import { projects, type Project } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Projects',
-  description: 'KSDO’s current and planned projects in education, teacher support, health and food security across South Sudan.',
+  description: 'Explore Knowledge Spear Development Organization projects in scholarships, learning materials, teacher support, health and food security in South Sudan.',
+  alternates: { canonical: '/projects' },
+  openGraph: { title: 'KSDO Projects in South Sudan', description: 'Education, teacher support and community development projects by KSDO.', url: 'https://ksdoss.org/projects', type: 'website' },
 };
 
 function ProjectCard({ p }: { p: Project }) {
