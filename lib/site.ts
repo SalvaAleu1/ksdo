@@ -45,7 +45,7 @@ export const donation = {
 export type Person = { name: string; role: string; photo: string; bio: string; phone?: string; email?: string };
 
 export const team: Person[] = [
-  { name: 'John Tier Bak', role: 'Executive Director', photo: '/team/john-tier-bak.jpg', bio: 'Leads KSDO’s strategic direction, institutional leadership and overall programme delivery, and heads the Secretariat.', phone: '+211 921 300937', email: 'info@ksdoss.org' },
+  { name: 'John Tier Bak', role: 'Executive Director', photo: '/team/john-tier-bak.jpg', bio: 'Leads KSDO’s strategic direction, institutional leadership and overall programme delivery, and heads the Secretariat.', phone: '+211 921 300937', email: 'tierbak@ksdoss.org' },
   { name: 'Deng Akech Deng', role: 'Project Manager', photo: '/team/deng-akech-deng.jpg', bio: 'Leads day-to-day project delivery, including workplans, timelines, implementation teams, risk management, partner coordination, monitoring and project reporting.', phone: '+211 925 252174', email: 'dengthonpiny@gmail.com' },
   { name: 'Salva Aleu Wol Aleu', role: 'Program Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates programme design and alignment across KSDO’s thematic areas, supports programme quality and integration, and ensures education, youth and community development priorities are reflected in programme plans.', phone: '+211922507799', email: 'programs@ksdoss.org' },
   { name: 'Apiny Ruop Deng', role: 'Finance Manager', photo: '/team/apiny-ruop-deng.jpg', bio: 'Oversees financial management, planning and accountability, so that resources are used responsibly.' },
