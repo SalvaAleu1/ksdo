@@ -11,17 +11,17 @@ export const org = {
   address: 'Agoth-Chithiik Building, Hai Referendum, Juba, South Sudan',
   phones: ['+211 921 300937', '+211 925 252174'],
   email: 'info@ksdoss.org',
-  website: 'www.ksdosouthsudan.org',
-  siteUrl: 'https://ksdosouthsudan.org',
+  website: 'www.ksdoss.org',
+  siteUrl: 'https://ksdoss.org',
   logo: '/logo.jpg',
   vision: 'Aspiring to accelerate the number of beneficiaries with optimum outcomes regarding their literacy potentials in continuity.',
   mission: 'To sponsor the best performing students for secondary and higher studies while mobilizing, enlisting and developing graduates who are promising future leaders to serve as teachers for schools of low-income communities in the country and to establish educational facilities.',
 };
 
 export const contacts = [
-  { name: 'John Tier Bak', role: 'Executive Director', tel: '+211 921 300937', email: 'tierbak98@gmail.com' },
-  { name: 'Marko Yak Manut', role: 'HR and Admin Officer', tel: '+211 924 223522', email: 'markoyakmanut@gmail.com' },
-  { name: 'Deng Akech Deng', role: 'Project Manager', tel: '+211 925 252174', email: 'dengthonpiny@gmail.com' },
+  { name: 'John Tier Bak', role: 'Executive Director', tel: '+211 921 300937', email: 'info@ksdoss.org' },
+  { name: 'Marko Yak Manut', role: 'HR and Admin Officer', tel: '+211 924 223522', email: 'info@ksdoss.org' },
+  { name: 'Deng Akech Deng', role: 'Project Manager', tel: '+211 925 252174', email: 'info@ksdoss.org' },
 ];
 
 // Donation settings. Fill in the bank details (or an external donation link) and they appear on /donate.
@@ -45,11 +45,11 @@ export const donation = {
 export type Person = { name: string; role: string; photo: string; bio: string; phone?: string; email?: string };
 
 export const team: Person[] = [
-  { name: 'John Tier Bak', role: 'Executive Director', photo: '/team/john-tier-bak.jpg', bio: 'Leads KSDO’s strategic direction, institutional leadership and overall programme delivery, and heads the Secretariat.', phone: '+211 921 300937', email: 'tierbak98@gmail.com' },
-  { name: 'Deng Akech Deng', role: 'Project Manager', photo: '/team/deng-akech-deng.jpg', bio: 'Coordinates programme planning and implementation across KSDO’s education and community development work.', phone: '+211 925 252174', email: 'dengthonpiny@gmail.com' },
-  { name: 'Salva Aleu Wol Aleu', role: 'Program Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates programme planning and implementation across KSDO’s education and community development work.' },
+  { name: 'John Tier Bak', role: 'Executive Director', photo: '/team/john-tier-bak.jpg', bio: 'Leads KSDO’s strategic direction, institutional leadership and overall programme delivery, and heads the Secretariat.', phone: '+211 921 300937', email: 'info@ksdoss.org' },
+  { name: 'Deng Akech Deng', role: 'Project Manager', photo: '/team/deng-akech-deng.jpg', bio: 'Leads day-to-day project delivery, including workplans, timelines, implementation teams, risk management, partner coordination, monitoring and project reporting.', phone: '+211 925 252174', email: 'info@ksdoss.org' },
+  { name: 'Salva Aleu Wol Aleu', role: 'Program Coordinator', photo: '/IMG_7967.JPG', bio: 'Coordinates programme design and alignment across KSDO’s thematic areas, supports programme quality and integration, and ensures education, youth and community development priorities are reflected in programme plans.' },
   { name: 'Apiny Ruop Deng', role: 'Finance Manager', photo: '/team/apiny-ruop-deng.jpg', bio: 'Oversees financial management, planning and accountability, so that resources are used responsibly.' },
-  { name: 'Marko Yak Manut', role: 'HR and Admin Officer', photo: '/team/marko-yak-manut.jpg', bio: 'Leads human resources and administration, supporting staff, volunteers and the Secretariat’s records.', phone: '+211 924 223522', email: 'markoyakmanut@gmail.com' },
+  { name: 'Marko Yak Manut', role: 'HR and Admin Officer', photo: '/team/marko-yak-manut.jpg', bio: 'Leads human resources and administration, supporting staff, volunteers and the Secretariat’s records.', phone: '+211 924 223522', email: 'info@ksdoss.org' },
   { name: 'Dr. Madut Ngot Aniin', role: 'Health Coordinator', photo: '/team/madut-ngot-aniin.jpg', bio: 'Coordinates KSDO’s health work, including health supplies for rural health facilities and mental and reproductive health support.' },
   { name: 'Simon Majok', role: 'Agriculture Coordinator', photo: '/team/simon-majok.jpg', bio: 'Coordinates agriculture and food security work, promoting modern farming methods and livelihood support for women and youth.' },
   { name: 'Eng. Monica Adut', role: 'Field Assistant', photo: '/team/monica-adut.jpg', bio: 'Supports KSDO’s field activities and engagement with communities, students and partner schools.' },
@@ -155,3 +155,5 @@ export const nav = [
   ['Our Team', '/team'],
   ['Contact', '/contact'],
 ] as const;
+
+export const slugify = (value: string) => value.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
